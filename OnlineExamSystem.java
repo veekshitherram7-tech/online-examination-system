@@ -543,6 +543,7 @@ class ExamPanel extends JPanel {
 
     private void onSaveAndNext() {
         saveCurrentAnswer();
+        frame.getMarked()[frame.getCurrentIndex()] = false;
         int index = frame.getCurrentIndex();
         if (index < frame.getQuestions().size() - 1) loadQuestion(index + 1);
         else updatePalette();
